@@ -7,10 +7,10 @@ jobs:
   graph:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
         with:
-          python-version: "3.12"
+          python-version: "3.15"
       # 5.1 reads the declarations from items (SR-0285), passes coverage rules on
       # to followers (SR-0275) and knows the meta-standard v1.1.0 GUIDE register.
       - run: pip install "throughline>=5.1"
